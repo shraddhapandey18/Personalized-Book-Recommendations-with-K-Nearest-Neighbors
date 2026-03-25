@@ -1,0 +1,21 @@
+book_id,title,author,genre,year
+1,To Kill a Mockingbird,Harper Lee,Fiction,1960
+2,1984,George Orwell,Dystopian,1949
+3,The Great Gatsby,F. Scott Fitzgerald,Fiction,1925
+4,Pride and Prejudice,Jane Austen,Romance,1813
+5,The Catcher in the Rye,J.D. Salinger,Fiction,1951
+6,The Hobbit,J.R.R. Tolkien,Fantasy,1937
+7,Dune,Frank Herbert,Science Fiction,1965
+8,The Lord of the Rings,J.R.R. Tolkien,Fantasy,1954
+9,Harry Potter and the Philosopher's Stone,J.K. Rowling,Fantasy,1997
+10,The Silmarillion,J.R.R. Tolkien,Fantasy,1977
+11,Foundation,Isaac Asimov,Science Fiction,1951
+12,Neuromancer,William Gibson,Science Fiction,1984
+13,The Handmaid's Tale,Margaret Atwood,Dystopian,1985
+14,Beloved,Toni Morrison,Fiction,1987
+15,The Odyssey,Homer,Epic,800
+16,Wuthering Heights,Emily Brontë,Romance,1847
+17,Jane Eyre,Charlotte Brontë,Romance,1847
+18,Moby-Dick,Herman Melville,Fiction,1851
+19,The Name of the Wind,Patrick Rothfuss,Fantasy,2007
+20,American Gods,Neil Gaiman,Fantasy,2001
